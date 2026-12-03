@@ -1,5 +1,6 @@
 # Réalisation de la batterie
 Guide pour fabriquer une batterie pour la caméra KOSMOS 3.5
+
 Caracéristiques : 3S3P 12,6V 9,6Ah 120Wh
 
 ## Contenu du kit
@@ -30,6 +31,7 @@ Caracéristiques : 3S3P 12,6V 9,6Ah 120Wh
 
 ## Consignes de sécurité
 ATTENTION, L'ESPACE DE TRAVAIL DOIT ETRE PROPRE ET SANS PARTIES METALLIQUES AU RISQUE DE PROVOQUER DES COURTS CIRCUITS.
+
 Au moment de la soudure des cellules, il est conseillé de protéger les bornes métaliques des cellules que l'on n'est pas en train de souder avec du scotch à peinture.
 
 ## Conseils et techniques pour le brasage (ou soudure)
@@ -74,8 +76,10 @@ Une fois la brasure faite, il permet d'avoir une liaison propre, solide et condu
 
 ![etamage_batterie](../pictures/etamage_batterie.jpg){width="400"}
 
-- souder le BMS au pack en soudant le fil bleu B- et le fil rouge
-- souder les câbles d'équilibrage aux bandes de nickel selon la photo
+- étamer les 2 emplacements sur la bande de nickel selon la photo
+- souder le fil bleu B- et le fil rouge du BMS
+- étamer les 4 emplacements sur la bande de nickel selon la photo
+- souder les câbles d'équilibrage seuls (non branchés au BMS) en respectant le schéma de câblage
 - vérifier toutes les tensions sur le connecteur d'équilibrage par rapport à B- (on doit retrouver environ 0V, 4V, 8V, 12V)
 - brancher le connecteur d'équilibrage au BMS
 - scotcher les câbles et la sonde de températures
