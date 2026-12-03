@@ -54,16 +54,15 @@ Une fois la brasure faite, il permet d'avoir une liaison propre, solide et condu
 ## Chapitre 3 : Assemblage du BMS sur le pack
 
 ### Préparation du BMS
-- couper et dénuder le fil bleu B- du BMS à 28mm
-- couper et dénuder le fil rouge à 135mm
-- couper la gaine thermo pour la positionner sur B- et le fil rouge
-- régler le fer à 350°C et souder le connecteur XT30 sur le fil bleu B- et sur le fil rouge
-- positionner et faire fondre la gaine thermo
-- étamer le fil noir P- et le fil rouge P+
-- souder le connecteur XT30
+- couper le fil noir P- du BMS à 28mm et le dénuder sur 5mm
+- couper le fil rouge à 135mm et le dénuder sur 5mm
+- couper la gaine thermo pour la positionner sur le fil noir et le fil rouge
+- régler le fer à 350°C et étamer le fil noir et le fil rouge
+- souder le connecteur XT30 sur le fil noir P- et sur le fil rouge
+- positionner et faire fondre la gaine thermo pour isoler
 
 ### Préparation des câbles d'équilibrage
-- couper et dénuder les fils du connecteur d'équilibrage selon les longueurs suivantes
+- couper et dénuder les fils du connecteur d'équilibrage selon les longueurs suivantes (à partir du connecteur blanc)
 	- fil noir : 145mm
 	- fil rouge 1 : 50mm
 	- fil rouge 2 : 135mm
@@ -74,12 +73,12 @@ Une fois la brasure faite, il permet d'avoir une liaison propre, solide et condu
 
 ![etamage_batterie](../pictures/etamage_batterie.jpg){width="400"}
 
-- souder le BMS au pack en soudant le fil noir P- et le fil rouge
+- souder le BMS au pack en soudant le fil bleu B- et le fil rouge
 - souder les câbles d'équilibrage aux bandes de nickel selon la photo
-- vérifier toutes les tensions sur le connecteur d'équilibrage par rapport à P- (on doit retrouver environ 0V,4V,8V,12V)
+- vérifier toutes les tensions sur le connecteur d'équilibrage par rapport à B- (on doit retrouver environ 0V,4V,8V,12V)
 - brancher le connecteur d'équilibrage au BMS
 - scotcher les câbles et la sonde de températures
-- attacher les câbles bleu P- et rouges ensemble à l'aide du collier de serrage
+- attacher les câbles noir P- et rouges ensemble à l'aide du collier de serrage
 
 ## Chapitre 4 : Test et recharge de la batterie
 - vérifier la tension de la batterie aux bornes du connecteur XT30
