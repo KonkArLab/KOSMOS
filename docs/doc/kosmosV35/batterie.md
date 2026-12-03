@@ -72,13 +72,13 @@ Une fois la brasure faite, il permet d'avoir une liaison propre, solide et condu
 - dénuder tous les fils sur 3mm
 	
 ### Soudure du pack
-- étamer les bandes de nickel selon la photo suivante
-
-![etamage_batterie](../pictures/etamage_batterie.jpg){width="400"}
 
 - étamer les 2 emplacements sur la bande de nickel selon la photo
 - souder le fil bleu B- et le fil rouge du BMS
-- étamer les 4 emplacements sur la bande de nickel selon la photo
+- étamer les 4 emplacements sur la bande de nickel selon les photos suivantes
+
+![etamage_batterie](../pictures/etamage_batterie.jpg){width="400"}
+
 - souder les câbles d'équilibrage seuls (non branchés au BMS) en respectant le schéma de câblage
 - vérifier toutes les tensions sur le connecteur d'équilibrage par rapport à B- (on doit retrouver environ 0V, 4V, 8V, 12V)
 - brancher le connecteur d'équilibrage au BMS
