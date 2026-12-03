@@ -62,11 +62,12 @@ Une fois la brasure faite, il permet d'avoir une liaison propre, solide et condu
 - positionner et faire fondre la gaine thermo pour isoler
 
 ### Préparation des câbles d'équilibrage
-- couper et dénuder les fils du connecteur d'équilibrage selon les longueurs suivantes (à partir du connecteur blanc)
+- couper les fils du connecteur d'équilibrage selon les longueurs suivantes (mesurer sans le connecteur blanc)
 	- fil noir : 145mm
 	- fil rouge 1 : 50mm
 	- fil rouge 2 : 135mm
 	- fil rouge 3 : 60mm
+- dénuder tous les fils sur 3mm
 	
 ### Soudure du pack
 - étamer les bandes de nickel selon la photo suivante
@@ -75,7 +76,7 @@ Une fois la brasure faite, il permet d'avoir une liaison propre, solide et condu
 
 - souder le BMS au pack en soudant le fil bleu B- et le fil rouge
 - souder les câbles d'équilibrage aux bandes de nickel selon la photo
-- vérifier toutes les tensions sur le connecteur d'équilibrage par rapport à B- (on doit retrouver environ 0V,4V,8V,12V)
+- vérifier toutes les tensions sur le connecteur d'équilibrage par rapport à B- (on doit retrouver environ 0V, 4V, 8V, 12V)
 - brancher le connecteur d'équilibrage au BMS
 - scotcher les câbles et la sonde de températures
 - attacher les câbles noir P- et rouges ensemble à l'aide du collier de serrage
